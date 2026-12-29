@@ -50,3 +50,7 @@ python plot_tours.py
 ## Team
 
 Group project for CMP3005 at Bahçeşehir University, by Amirhossein Beigi, Barbod Borhani and Radin Akbari. The code has been reorganised since the course and every experiment was run again.
+
+## License
+
+[MIT](LICENSE)
