@@ -40,6 +40,9 @@ def test_exact_matches_brute_force():
         lambda d: ant_colony.solve(d, seed=0, ants=10, iterations=20),
         lambda d: annealing.solve(d, seed=0, moves_per_temp=20),
         greedy_two_opt.solve,
+        lambda d: ant_colony.solve(d, seed=0, seconds=0.1),
+        lambda d: annealing.solve(d, seed=0, seconds=0.1),
+        lambda d: greedy_two_opt.solve_restarts(d, seed=0, seconds=0.1),
     ],
 )
 def test_solvers_return_valid_tours(solve):

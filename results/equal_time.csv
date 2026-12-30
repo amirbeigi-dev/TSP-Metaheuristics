@@ -1,0 +1,7 @@
+cities,solver,maps,seconds,mean_gap_percent,smallest_gap,largest_gap,shortest_on
+50,Ant colony,10,5,2.85,0.17,4.69,0
+50,Simulated annealing,10,5,0.1,-0.0,0.32,8
+50,"Greedy + 2-opt, restarted",10,5,0.77,-0.0,1.92,3
+200,Ant colony,10,5,12.58,6.73,17.05,0
+200,Simulated annealing,10,5,2.44,1.39,3.88,10
+200,"Greedy + 2-opt, restarted",10,5,3.43,2.42,4.12,0
